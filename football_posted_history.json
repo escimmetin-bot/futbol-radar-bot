@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-da-dursun-zbek-y-netiminde-ayr-l-k-i-s",
-    "title": "Galatasaray'da Dursun Özbek yönetiminde ayrılık! İstifa resmen açıklandı",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794584260.3534408
-  },
-  {
     "slug": "acun-il-cal-dan-dev-hamle-avrupa-kupalar-yeniden-e",
     "title": "Acun Ilıcalı'dan dev hamle! Avrupa kupaları yeniden Exxen'de",
     "club": "A MİLLİ TAKIM",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1795898248.137003
+  },
+  {
+    "slug": "yazili-zet-real-madrid-alaves-ma-sonucu-1-2",
+    "title": "(YAZILI ÖZET) Real Madrid - Alaves Maç Sonucu: 1-2",
+    "club": "REAL MADRİD / ARDA GÜLER",
+    "status": "posted_telegram",
+    "ts": 1795905146.1447575
   }
 ]
