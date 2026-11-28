@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-tarfin-de-ayr-l-k-ya-and-resmi-a-klama-",
-    "title": "Fenerbahçe Tarfin'de ayrılık yaşandı! Resmi açıklama yapıldı",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794577198.5419629
-  },
-  {
     "slug": "galatasaray-da-dursun-zbek-y-netiminde-ayr-l-k-i-s",
     "title": "Galatasaray'da Dursun Özbek yönetiminde ayrılık! İstifa resmen açıklandı",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1795890792.3978589
+  },
+  {
+    "slug": "galatasaray-be-ikta-derbisinin-haz-rl-klar-n-s-rd-",
+    "title": "Galatasaray, Beşiktaş derbisinin hazırlıklarını sürdürdü",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1795898248.137003
   }
 ]
