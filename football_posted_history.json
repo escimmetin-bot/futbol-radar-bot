@@ -1,12 +1,5 @@
 [
   {
-    "slug": "emre-bel-zo-lu-shakhtar-n-y-ld-z-n-istiyor-arda-tu",
-    "title": "Emre Belözoğlu, Shakhtar'ın yıldızını istiyor! Arda Turan ile görüşüp transferi biterecek",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794552866.3096492
-  },
-  {
     "slug": "a-milli-tak-m-da-44-y-l-sonra-bir-ilk-tarihe-ge-en",
     "title": "A Milli Takım'da 44 yıl sonra bir ilk! Tarihe geçen seri...",
     "club": "A MİLLİ TAKIM",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1795867956.6164982
+  },
+  {
+    "slug": "ey-pspor-dan-3-b-y-e-transfer-karmas-galatasaray-b",
+    "title": "Eyüpspor'dan 3 büyüğe transfer çıkarması! Galatasaray, Beşiktaş ve Trabzonspor'dan 4 yıldız",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1795876690.026868
   }
 ]
