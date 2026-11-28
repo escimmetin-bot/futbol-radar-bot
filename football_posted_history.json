@@ -1,12 +1,5 @@
 [
   {
-    "slug": "a-milli-tak-m-da-44-y-l-sonra-bir-ilk-tarihe-ge-en",
-    "title": "A Milli Takım'da 44 yıl sonra bir ilk! Tarihe geçen seri...",
-    "club": "A MİLLİ TAKIM",
-    "status": "posted_telegram",
-    "ts": 1794561912.8048923
-  },
-  {
     "slug": "be-ikta-n-transfer-listesindeki-iki-stoper-ortaya-",
     "title": "Beşiktaş'ın transfer listesindeki iki stoper ortaya çıktı",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1795876690.026868
+  },
+  {
+    "slug": "kul-pler-birli-i-nden-yay-n-ihalesi-a-klamas-rekor",
+    "title": "Kulüpler Birliği'nden yayın ihalesi açıklaması: Rekor imza...",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795883795.807544
   }
 ]
