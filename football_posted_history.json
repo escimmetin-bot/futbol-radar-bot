@@ -1,12 +1,5 @@
 [
   {
-    "slug": "be-ikta-n-transfer-listesindeki-iki-stoper-ortaya-",
-    "title": "Beşiktaş'ın transfer listesindeki iki stoper ortaya çıktı",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1794568905.52386
-  },
-  {
     "slug": "fenerbah-e-tarfin-de-ayr-l-k-ya-and-resmi-a-klama-",
     "title": "Fenerbahçe Tarfin'de ayrılık yaşandı! Resmi açıklama yapıldı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1795883795.807544
+  },
+  {
+    "slug": "galatasaray-a-da-faktoring-fenerbah-e-tarfin-73-69",
+    "title": "Galatasaray Çağdaş Faktoring-Fenerbahçe Tarfin: 73-69 (Maç sonucu-yazılı özet)",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1795890792.3978589
   }
 ]
