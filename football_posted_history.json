@@ -1,12 +1,5 @@
 [
   {
-    "slug": "aleksey-batrakov-ampiyonlar-ligi-benim-hayalimdi",
-    "title": "Aleksey Batrakov: \"Şampiyonlar Ligi benim hayalimdi\"",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794668746.2997494
-  },
-  {
     "slug": "abb-fomget-be-ikta-1-1-ma-sonucu-yaz-l-zet",
     "title": "ABB FOMGET-Beşiktaş: 1-1 (Maç sonucu-yazılı özet)",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1795984767.9164598
+  },
+  {
+    "slug": "13-y-l-st-ste-ampiyon-olmu-lard-k-me-d-t-ler",
+    "title": "13 yıl üst üste şampiyon olmuşlardı! Küme düştüler",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795991775.6338289
   }
 ]
