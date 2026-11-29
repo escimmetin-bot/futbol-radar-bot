@@ -1,12 +1,5 @@
 [
   {
-    "slug": "acun-il-cal-dan-dev-hamle-avrupa-kupalar-yeniden-e",
-    "title": "Acun Ilıcalı'dan dev hamle! Avrupa kupaları yeniden Exxen'de",
-    "club": "A MİLLİ TAKIM",
-    "status": "posted_telegram",
-    "ts": 1794591618.5640721
-  },
-  {
     "slug": "antonelli-den-verstappen-e-ampiyonluk-resti",
     "title": "Antonelli'den Verstappen'e şampiyonluk resti!",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "REAL MADRİD / ARDA GÜLER",
     "status": "posted_telegram",
     "ts": 1795905146.1447575
+  },
+  {
+    "slug": "raimond-sassari-be-ikta-38-38-ma-sonucu-yaz-l-zet",
+    "title": "Raimond Sassari-Beşiktaş: 38-38 (Maç sonucu-yazılı özet)",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1795911324.0563095
   }
 ]
