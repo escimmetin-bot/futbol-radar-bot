@@ -1,12 +1,5 @@
 [
   {
-    "slug": "hakan-alhano-lu-fenerbah-e-ye-mi-geliyor-10-milyon",
-    "title": "Hakan Çalhanoğlu Fenerbahçe'ye mi geliyor? 10 milyon euro iddiası",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794642672.0344288
-  },
-  {
     "slug": "galatasaray-da-5-ayr-l-k-iddias-leroy-sane-ve-i-lk",
     "title": "Galatasaray'da 5 ayrılık iddiası! Leroy Sane ve İlkay Gündoğan...",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1795954438.0366597
+  },
+  {
+    "slug": "fenerbah-e-medicana-i-lbank-ma-sonucu-3-0",
+    "title": "Fenerbahçe Medicana İlbank Maçı Sonucu: 3-0",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1795963063.1229415
   }
 ]
