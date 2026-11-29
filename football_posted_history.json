@@ -1,12 +1,5 @@
 [
   {
-    "slug": "basketbol-s-per-ligi-nde-dev-derbi-fenerbah-e-anad",
-    "title": "Basketbol Süper Ligi'nde dev derbi: Fenerbahçe-Anadolu Efes",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794662595.1028023
-  },
-  {
     "slug": "aleksey-batrakov-ampiyonlar-ligi-benim-hayalimdi",
     "title": "Aleksey Batrakov: \"Şampiyonlar Ligi benim hayalimdi\"",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1795977335.4544039
+  },
+  {
+    "slug": "arsenal-2-2-manchester-city-ma-sonucu-premier-lig-",
+    "title": "Arsenal 2-2 Manchester City Maç Sonucu | Premier Lig'de dev derbi",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795984767.9164598
   }
 ]
