@@ -1,12 +1,5 @@
 [
   {
-    "slug": "asvel-be-ikta-ma-sonucu-91-95-kartal-dan-fransa-da",
-    "title": "ASVEL -  Beşiktaş Maç Sonucu: 91-95 Kartal'dan Fransa'da muhteşem geri dönüş",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1794612690.8585846
-  },
-  {
     "slug": "man-utd-paz-ve-chelsea-nin-kounde-yi-hedef-almas-n",
     "title": "Man Utd, Paz ve Chelsea'nin Kounde'yi hedef almasını istiyor - Cumartesi günkü dedikodu",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1795924128.2974386
+  },
+  {
+    "slug": "mu-laspor-mardin-1969-3-0-ma-sonucu-yaz-l-zet",
+    "title": "Muğlaspor-Mardin 1969: 3-0 (Maç sonucu-yazılı özet)",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795931378.3361526
   }
 ]
