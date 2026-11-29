@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-da-5-ayr-l-k-iddias-leroy-sane-ve-i-lk",
-    "title": "Galatasaray'da 5 ayrılık iddiası! Leroy Sane ve İlkay Gündoğan...",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794648865.846687
-  },
-  {
     "slug": "serdar-aziz-futbolu-b-rakt-inter-galatasaray-ve-fe",
     "title": "Serdar Aziz futbolu bıraktı! Inter, Galatasaray ve Fenerbahçe itirafları",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1795963063.1229415
+  },
+  {
+    "slug": "imsa-bk-mersin-be-ikta-boa-ma-sonucu-82-73",
+    "title": "Çimsa ÇBK Mersin -  Beşiktaş BOA: Maç sonucu: 82-73",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1795970169.9095736
   }
 ]
