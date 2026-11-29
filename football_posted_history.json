@@ -1,12 +1,5 @@
 [
   {
-    "slug": "serdar-aziz-futbolu-b-rakt-inter-galatasaray-ve-fe",
-    "title": "Serdar Aziz futbolu bıraktı! Inter, Galatasaray ve Fenerbahçe itirafları",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794654746.3069155
-  },
-  {
     "slug": "basketbol-s-per-ligi-nde-dev-derbi-fenerbah-e-anad",
     "title": "Basketbol Süper Ligi'nde dev derbi: Fenerbahçe-Anadolu Efes",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1795970169.9095736
+  },
+  {
+    "slug": "ke-i-reng-c-1-1-kayserispor-ma-sonucu-liderlik-f-r",
+    "title": "Keçiörengücü 1-1 Kayserispor Maç Sonucu | Liderlik fırsatını kaçırdı",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795977335.4544039
   }
 ]
