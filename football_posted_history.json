@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fla-i-ddi-a-torreira-galatasaray-da-mecburen-kald",
-    "title": "FLAŞ İDDİA | Torreira Galatasaray'da mecburen kaldı",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794605863.810731
-  },
-  {
     "slug": "asvel-be-ikta-ma-sonucu-91-95-kartal-dan-fransa-da",
     "title": "ASVEL -  Beşiktaş Maç Sonucu: 91-95 Kartal'dan Fransa'da muhteşem geri dönüş",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1795916881.107173
+  },
+  {
+    "slug": "besnik-hasi-transfer-al-malar-m-z-olacak",
+    "title": "Besnik Hasi: \"Transfer çalışmalarımız olacak\"",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795924128.2974386
   }
 ]
