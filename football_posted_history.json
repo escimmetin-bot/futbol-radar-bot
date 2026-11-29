@@ -1,12 +1,5 @@
 [
   {
-    "slug": "antonelli-den-verstappen-e-ampiyonluk-resti",
-    "title": "Antonelli'den Verstappen'e şampiyonluk resti!",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794599034.5331337
-  },
-  {
     "slug": "fla-i-ddi-a-torreira-galatasaray-da-mecburen-kald",
     "title": "FLAŞ İDDİA | Torreira Galatasaray'da mecburen kaldı",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1795911324.0563095
+  },
+  {
+    "slug": "halkbank-fenerbah-e-medicana-3-2-ma-sonucu-yaz-l-z",
+    "title": "Halkbank-Fenerbahçe Medicana: 3-2 (Maç sonucu-yazılı özet)",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1795916881.107173
   }
 ]
