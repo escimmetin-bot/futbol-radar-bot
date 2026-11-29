@@ -1,12 +1,5 @@
 [
   {
-    "slug": "hollanda-yunanistan-7-0-ma-sonucu-ma-zeti-yaz-l",
-    "title": "Hollanda - Yunanistan: 7-0 Maç sonucu, maç özeti (Yazılı)",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794634791.9743488
-  },
-  {
     "slug": "hakan-alhano-lu-fenerbah-e-ye-mi-geliyor-10-milyon",
     "title": "Hakan Çalhanoğlu Fenerbahçe'ye mi geliyor? 10 milyon euro iddiası",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1795947571.5584335
+  },
+  {
+    "slug": "trabzonspor-transfer-g-ndemindeki-iki-futbolcu-i-i",
+    "title": "Trabzonspor, transfer gündemindeki iki futbolcu için geri adım attı",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1795954438.0366597
   }
 ]
