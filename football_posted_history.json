@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ma-sonucu-portekiz-danimarka-ma-sonucu-1-4",
-    "title": "(MAÇ SONUCU) Portekiz - Danimarka Maç Sonucu: 1-4",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794707719.4397783
-  },
-  {
     "slug": "sakaryaspor-ankara-demirspor-1-2-ma-sonucu-ma-zeti",
     "title": "Sakaryaspor - Ankara Demirspor: 1-2 Maç sonucu, maç özeti (Yazılı)",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796027537.447362
+  },
+  {
+    "slug": "fenerbah-e-den-ayr-lan-dirk-kuyt-n-yeni-tak-m-bell",
+    "title": "Fenerbahçe'den ayrılan Dirk Kuyt'ın yeni takımı belli oldu! Resmi açıklama geldi",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796033271.4644933
   }
 ]
