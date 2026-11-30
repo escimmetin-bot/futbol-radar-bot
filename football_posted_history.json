@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ma-sonucu-band-rma-bordo-bk-kar-yaka-ma-sonucu-83-",
-    "title": "(MAÇ SONUCU) Bandırma Bordo BK - Karşıyaka Maç Sonucu: 83-75",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794690174.8165333
-  },
-  {
     "slug": "ma-sonucu-biotekno-k-rfez-galatasaray-mct-technic-",
     "title": "(MAÇ SONUCU) Biotekno Körfez - Galatasaray MCT Technic: 82-81",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1796004848.7948456
+  },
+  {
+    "slug": "derbi-ncesi-osimhen-in-durumu-belli-oldu-oynayacak",
+    "title": "Derbi öncesi Osimhen'in durumu belli oldu! Oynayacak mı?",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796014991.9175887
   }
 ]
