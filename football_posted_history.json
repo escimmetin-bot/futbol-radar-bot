@@ -1,12 +1,5 @@
 [
   {
-    "slug": "abb-fomget-be-ikta-1-1-ma-sonucu-yaz-l-zet",
-    "title": "ABB FOMGET-Beşiktaş: 1-1 (Maç sonucu-yazılı özet)",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1794675893.715341
-  },
-  {
     "slug": "tofa-trabzonspor-75-61-ma-sonucu-yaz-l-zet",
     "title": "TOFAŞ-Trabzonspor: 75-61 (Maç sonucu-yazılı özet)",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1795991775.6338289
+  },
+  {
+    "slug": "119-y-ll-k-kul-p-tarihinde-bir-ilk-ampiyonluk-87-d",
+    "title": "119 yıllık kulüp tarihinde bir ilk! Şampiyonluk 87. dakikada geldi",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1795999400.9228344
   }
 ]
