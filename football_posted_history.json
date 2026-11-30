@@ -1,12 +1,5 @@
 [
   {
-    "slug": "tofa-trabzonspor-75-61-ma-sonucu-yaz-l-zet",
-    "title": "TOFAŞ-Trabzonspor: 75-61 (Maç sonucu-yazılı özet)",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1794684741.982302
-  },
-  {
     "slug": "ma-sonucu-band-rma-bordo-bk-kar-yaka-ma-sonucu-83-",
     "title": "(MAÇ SONUCU) Bandırma Bordo BK - Karşıyaka Maç Sonucu: 83-75",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1795999400.9228344
+  },
+  {
+    "slug": "zeynep-mestan-ilk-ma-nda-f-rt-na-gibi-esti",
+    "title": "Zeynep Mestan, ilk maçında fırtına gibi esti!",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1796004848.7948456
   }
 ]
