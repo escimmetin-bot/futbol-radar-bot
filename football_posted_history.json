@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ma-sonucu-biotekno-k-rfez-galatasaray-mct-technic-",
-    "title": "(MAÇ SONUCU) Biotekno Körfez - Galatasaray MCT Technic: 82-81",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794698716.5784183
-  },
-  {
     "slug": "ma-sonucu-portekiz-danimarka-ma-sonucu-1-4",
     "title": "(MAÇ SONUCU) Portekiz - Danimarka Maç Sonucu: 1-4",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796014991.9175887
+  },
+  {
+    "slug": "galatasaray-da-derbi-ncesi-victor-osimhen-karar-be",
+    "title": "Galatasaray'da derbi öncesi Victor Osimhen kararı belli oldu",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796027537.447362
   }
 ]
