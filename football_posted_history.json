@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bar-alper-y-lmaz-n-babas-ndan-fla-transfer-a-klama",
-    "title": "Barış Alper Yılmaz'ın babasından flaş transfer açıklaması!",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794749094.0986793
-  },
-  {
     "slug": "felipe-augusto-trabzonspor-a-gol-att-sevinmedi",
     "title": "Felipe Augusto, Trabzonspor'a gol attı, sevinmedi",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796075164.608858
+  },
+  {
+    "slug": "be-ikta-derbisi-sonras-bar-alper-y-lmaz-konu-tu",
+    "title": "Beşiktaş derbisi sonrası Barış Alper Yılmaz konuştu!",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796082763.1165602
   }
 ]
