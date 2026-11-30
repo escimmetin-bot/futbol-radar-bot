@@ -1,12 +1,5 @@
 [
   {
-    "slug": "sakaryaspor-ankara-demirspor-1-2-ma-sonucu-ma-zeti",
-    "title": "Sakaryaspor - Ankara Demirspor: 1-2 Maç sonucu, maç özeti (Yazılı)",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794714092.9567673
-  },
-  {
     "slug": "kocaelispor-i-stanbulspor-1-0-ma-sonucu-ma-zeti-ya",
     "title": "Kocaelispor - İstanbulspor: 1-0 Maç sonucu, maç özeti (Yazılı)",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796033271.4644933
+  },
+  {
+    "slug": "duyurdular-galatasaray-dan-transferde-richarlison-",
+    "title": "Duyurdular! Galatasaray'dan transferde Richarlison bombası",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796043377.9817464
   }
 ]
