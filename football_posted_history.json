@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-stoper-i-in-rakibinin-kap-s-n-alacak-y",
-    "title": "Galatasaray, stoper için rakibinin kapısını çalacak! Yarı fiyatına indi...",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794729351.8257234
-  },
-  {
     "slug": "fenerbah-e-den-fransa-ya-transfer-karmas-2-oyuncu-",
     "title": "Fenerbahçe'den Fransa'ya transfer çıkarması! 2 oyuncu için çalışmalar başladı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796053011.5750716
+  },
+  {
+    "slug": "italiano-dan-galatasaray-derbisi-ncesi-iddial-s-zl",
+    "title": "Italiano'dan Galatasaray derbisi öncesi iddialı sözler",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796061346.642689
   }
 ]
