@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-den-fransa-ya-transfer-karmas-2-oyuncu-",
-    "title": "Fenerbahçe'den Fransa'ya transfer çıkarması! 2 oyuncu için çalışmalar başladı",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794735357.7623105
-  },
-  {
     "slug": "be-ikta-tan-vaclav-cerny-karar",
     "title": "Beşiktaş'tan Vaclav Cerny kararı!",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796061346.642689
+  },
+  {
+    "slug": "bakan-ift-i-den-be-ikta-l-dada-mamo-ya-derbi-s-rpr",
+    "title": "Bakan Çiftçi'den Beşiktaşlı Dadaş Mamo'ya derbi sürprizi",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796068690.7867742
   }
 ]
