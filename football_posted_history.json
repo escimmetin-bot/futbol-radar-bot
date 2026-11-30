@@ -1,12 +1,5 @@
 [
   {
-    "slug": "kocaelispor-i-stanbulspor-1-0-ma-sonucu-ma-zeti-ya",
-    "title": "Kocaelispor - İstanbulspor: 1-0 Maç sonucu, maç özeti (Yazılı)",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794721349.574211
-  },
-  {
     "slug": "galatasaray-stoper-i-in-rakibinin-kap-s-n-alacak-y",
     "title": "Galatasaray, stoper için rakibinin kapısını çalacak! Yarı fiyatına indi...",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796043377.9817464
+  },
+  {
+    "slug": "be-ikta-u19-galatasaray-u19-ma-sonucu-1-2",
+    "title": "Beşiktaş U19 - Galatasaray U19 Maç Sonucu: 1-2",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796053011.5750716
   }
 ]
