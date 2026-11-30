@@ -1,12 +1,5 @@
 [
   {
-    "slug": "be-ikta-tan-vaclav-cerny-karar",
-    "title": "Beşiktaş'tan Vaclav Cerny kararı!",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1794742094.4441698
-  },
-  {
     "slug": "bar-alper-y-lmaz-n-babas-ndan-fla-transfer-a-klama",
     "title": "Barış Alper Yılmaz'ın babasından flaş transfer açıklaması!",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796068690.7867742
+  },
+  {
+    "slug": "fenerbah-e-den-fransa-ya-transfer-karmas-2-oyuncu-",
+    "title": "Fenerbahçe'den Fransa'ya transfer çıkarması! 2 oyuncu için çalışmalar başladı",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796075164.608858
   }
 ]
