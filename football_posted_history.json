@@ -1,12 +1,5 @@
 [
   {
-    "slug": "transfer-haberi-avrupa-da-u-urcan-ak-r-d-ellosu-tr",
-    "title": "TRANSFER HABERİ | Avrupa'da Uğurcan Çakır düellosu! Trabzonspor'un kapısını çaldılar",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1794783657.162185
-  },
-  {
     "slug": "galatasaray-haberi-osimhen-le-kritik-transfer-g-r-",
     "title": "GALATASARAY HABERİ: Osimhen'le kritik transfer görüşmesi! 1 hafta içinde...",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796122752.7160423
+  },
+  {
+    "slug": "band-rmaspor-ankaraspor-2-0-ma-sonucu",
+    "title": "Bandırmaspor - Ankaraspor: 2-0 Maç Sonucu",
+    "club": "A MİLLİ TAKIM",
+    "status": "posted_telegram",
+    "ts": 1796130395.7943065
   }
 ]
