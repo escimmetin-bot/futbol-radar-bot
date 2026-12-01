@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-daikin-3-1-kazand-g-ztepe-deplasman-nd",
-    "title": "Galatasaray Daikin 3-1 kazandı! Göztepe deplasmanında kritik zafer",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794771304.3722367
-  },
-  {
     "slug": "as-far-kad-nlar-afrika-ampiyonlar-ligi-ampiyonlu-u",
     "title": "AS FAR, Kadınlar Afrika Şampiyonlar Ligi şampiyonluğunu korudu",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1796103635.2038367
+  },
+  {
+    "slug": "be-ikta-l-y-neticilerden-derbi-ncesinde-vefat-eden",
+    "title": "Beşiktaşlı yöneticilerden derbi öncesinde vefat eden taraftarın ailesine taziye ziyareti",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796112315.6926365
   }
 ]
