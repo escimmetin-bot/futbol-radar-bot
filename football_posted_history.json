@@ -1,12 +1,5 @@
 [
   {
-    "slug": "as-far-kad-nlar-afrika-ampiyonlar-ligi-ampiyonlu-u",
-    "title": "AS FAR, Kadınlar Afrika Şampiyonlar Ligi şampiyonluğunu korudu",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1794776781.8932767
-  },
-  {
     "slug": "transfer-haberi-avrupa-da-u-urcan-ak-r-d-ellosu-tr",
     "title": "TRANSFER HABERİ | Avrupa'da Uğurcan Çakır düellosu! Trabzonspor'un kapısını çaldılar",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796112315.6926365
+  },
+  {
+    "slug": "archie-brown-un-menajeri-transfer-tekliflerini-g-r",
+    "title": "Archie Brown'un menajeri transfer tekliflerini görüşmek üzere İstanbul'a geldi",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796122752.7160423
   }
 ]
