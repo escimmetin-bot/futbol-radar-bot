@@ -1,12 +1,5 @@
 [
   {
-    "slug": "felipe-augusto-trabzonspor-a-gol-att-sevinmedi",
-    "title": "Felipe Augusto, Trabzonspor'a gol attı, sevinmedi",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1794755214.5310528
-  },
-  {
     "slug": "tolu-arokodare-den-trabzonspor-itiraf",
     "title": "Tolu Arokodare'den Trabzonspor itirafı",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796082763.1165602
+  },
+  {
+    "slug": "bar-alper-y-lmaz-n-babas-ndan-fla-transfer-a-klama",
+    "title": "Barış Alper Yılmaz'ın babasından flaş transfer açıklaması!",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796095728.0056322
   }
 ]
