@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-haberi-osimhen-le-kritik-transfer-g-r-",
-    "title": "GALATASARAY HABERİ: Osimhen'le kritik transfer görüşmesi! 1 hafta içinde...",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794795476.889856
-  },
-  {
     "slug": "transfer-haberleri-fenerbah-e-de-hedef-mitrovic-av",
     "title": "TRANSFER HABERLERİ | Fenerbahçe'de hedef Mitrovic! Avrupa'ya dönmek istiyor",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "A MİLLİ TAKIM",
     "status": "posted_telegram",
     "ts": 1796130395.7943065
+  },
+  {
+    "slug": "transfer-haberi-avrupa-da-u-urcan-ak-r-d-ellosu-tr",
+    "title": "TRANSFER HABERİ | Avrupa'da Uğurcan Çakır düellosu! Trabzonspor'un kapısını çaldılar",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1796139569.8041542
   }
 ]
