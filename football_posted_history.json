@@ -1,12 +1,5 @@
 [
   {
-    "slug": "tolu-arokodare-den-trabzonspor-itiraf",
-    "title": "Tolu Arokodare'den Trabzonspor itirafı",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1794762404.079805
-  },
-  {
     "slug": "galatasaray-daikin-3-1-kazand-g-ztepe-deplasman-nd",
     "title": "Galatasaray Daikin 3-1 kazandı! Göztepe deplasmanında kritik zafer",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796095728.0056322
+  },
+  {
+    "slug": "cagliari-milan-0-1-ma-sonucu-yaz-l-zet",
+    "title": "Cagliari-Milan: 0-1 (Maç sonucu-yazılı özet)",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1796103635.2038367
   }
 ]
