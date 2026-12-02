@@ -1,12 +1,5 @@
 [
   {
-    "slug": "transfer-haberleri-fenerbah-e-de-hedef-mitrovic-av",
-    "title": "TRANSFER HABERLERİ | Fenerbahçe'de hedef Mitrovic! Avrupa'ya dönmek istiyor",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794806475.5979462
-  },
-  {
     "slug": "fenerbah-e-transfer-haberi-skriniar-da-maa-problem",
     "title": "FENERBAHÇE TRANSFER HABERİ | Skriniar'da maaş problemi! İkna çalışmaları sürüyor",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1796139569.8041542
+  },
+  {
+    "slug": "galatasaray-haberi-osimhen-le-kritik-transfer-g-r-",
+    "title": "GALATASARAY HABERİ: Osimhen'le kritik transfer görüşmesi! 1 hafta içinde...",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796217982.6199422
   }
 ]
