@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-transfer-haberi-skriniar-da-maa-problem",
-    "title": "FENERBAHÇE TRANSFER HABERİ | Skriniar'da maaş problemi! İkna çalışmaları sürüyor",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794812485.2537572
-  },
-  {
     "slug": "victor-osimhen-dursun-zbek-le-g-r-t-2-y-ll-k-imza-",
     "title": "Victor Osimhen, Dursun Özbek'le görüştü, 2 yıllık imza atıldı",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796217982.6199422
+  },
+  {
+    "slug": "levallois-paris-saint-cloud-0-fenerbah-e-medicana-",
+    "title": "Levallois Paris Saint Cloud: 0 Fenerbahçe Medicana: 3 Maç Sonucu",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796374444.956511
   }
 ]
