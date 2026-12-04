@@ -1,12 +1,5 @@
 [
   {
-    "slug": "victor-osimhen-dursun-zbek-le-g-r-t-2-y-ll-k-imza-",
-    "title": "Victor Osimhen, Dursun Özbek'le görüştü, 2 yıllık imza atıldı",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1794821827.8486438
-  },
-  {
     "slug": "sel-uk-i-nan-emre-bel-zo-lu-mutlaka-bir-hava-katac",
     "title": "Selçuk İnan: \"Emre Belözoğlu mutlaka bir hava katacaktır\"",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796374444.956511
+  },
+  {
+    "slug": "i-talyanlar-man-etten-verdi-hakan-alhano-lu-nun-ye",
+    "title": "İtalyanlar manşetten verdi: Hakan Çalhanoğlu'nun yeni adresi",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796405809.0801077
   }
 ]
