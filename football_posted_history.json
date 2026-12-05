@@ -1,12 +1,5 @@
 [
   {
-    "slug": "d-nya-devlerinin-g-zdesi-real-madrid-e-do-ru-manch",
-    "title": "Dünya devlerinin gözdesi, Real Madrid'e doğru! Manchester United'a veda etti",
-    "club": "REAL MADRİD / ARDA GÜLER",
-    "status": "posted_telegram",
-    "ts": 1795024068.2908833
-  },
-  {
     "slug": "galatasaray-mct-technic-legia-var-ova-88-81-ma-son",
     "title": "Galatasaray MCT Technic-Legia Varşova: 88-81 (Maç sonucu-yazılı özet)",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796458316.8054554
+  },
+  {
+    "slug": "fenerbah-e-transfer-haberi-skriniar-da-maa-problem",
+    "title": "FENERBAHÇE TRANSFER HABERİ | Skriniar'da maaş problemi! İkna çalışmaları sürüyor",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796491363.9637792
   }
 ]
