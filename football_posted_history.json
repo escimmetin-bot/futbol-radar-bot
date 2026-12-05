@@ -1,12 +1,5 @@
 [
   {
-    "slug": "sel-uk-i-nan-emre-bel-zo-lu-mutlaka-bir-hava-katac",
-    "title": "Selçuk İnan: \"Emre Belözoğlu mutlaka bir hava katacaktır\"",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1794827301.5301585
-  },
-  {
     "slug": "fenerbah-e-de-iki-y-ld-z-ameliyat-edildi-resmi-a-k",
     "title": "Fenerbahçe'de iki yıldız ameliyat edildi! Resmi açıklama geldi",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796405809.0801077
+  },
+  {
+    "slug": "galatasaray-da-rizespor-ma-na-damga-vuran-detay-le",
+    "title": "Galatasaray'da Rizespor maçına damga vuran detay: Lemina!",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796430399.621849
   }
 ]
