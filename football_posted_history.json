@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-de-iki-y-ld-z-ameliyat-edildi-resmi-a-k",
-    "title": "Fenerbahçe'de iki yıldız ameliyat edildi! Resmi açıklama geldi",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795017194.9618895
-  },
-  {
     "slug": "d-nya-devlerinin-g-zdesi-real-madrid-e-do-ru-manch",
     "title": "Dünya devlerinin gözdesi, Real Madrid'e doğru! Manchester United'a veda etti",
     "club": "REAL MADRİD / ARDA GÜLER",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796430399.621849
+  },
+  {
+    "slug": "transfer-haberleri-fenerbah-e-de-hedef-mitrovic-av",
+    "title": "TRANSFER HABERLERİ | Fenerbahçe'de hedef Mitrovic! Avrupa'ya dönmek istiyor",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796458316.8054554
   }
 ]
