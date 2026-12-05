@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-mct-technic-legia-var-ova-88-81-ma-son",
-    "title": "Galatasaray MCT Technic-Legia Varşova: 88-81 (Maç sonucu-yazılı özet)",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795031359.9835994
-  },
-  {
     "slug": "ognjen-mimovic-e-gaziantep-fk-talip-oldu",
     "title": "Ognjen Mimovic’e Gaziantep FK talip oldu!",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796491363.9637792
+  },
+  {
+    "slug": "danimarka-t-rkiye-40-16-ma-sonucu-yaz-l-zet",
+    "title": "Danimarka-Türkiye: 40-16 (Maç sonucu-yazılı özet)",
+    "club": "A MİLLİ TAKIM",
+    "status": "posted_telegram",
+    "ts": 1796513011.904829
   }
 ]
