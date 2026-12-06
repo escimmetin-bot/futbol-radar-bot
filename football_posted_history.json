@@ -1,12 +1,5 @@
 [
   {
-    "slug": "be-ikta-real-madrid-83-79-ma-sonucu-yaz-l-zet",
-    "title": "Beşiktaş - Real Madrid: 83-79 (Maç sonucu-yazılı özet)",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795045239.6343775
-  },
-  {
     "slug": "niners-chemnitz-tofa-85-94-ma-sonucu-yaz-l-zet",
     "title": "NINERS Chemnitz - TOFAŞ: 85-94 (Maç sonucu-yazılı özet)",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796530142.4809096
+  },
+  {
+    "slug": "vincenzo-italiano-dan-kadroda-3-de-i-iklik",
+    "title": "Vincenzo Italiano'dan kadroda 3 değişiklik",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796564937.933981
   }
 ]
