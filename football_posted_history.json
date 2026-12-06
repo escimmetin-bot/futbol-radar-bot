@@ -1,12 +1,5 @@
 [
   {
-    "slug": "niners-chemnitz-tofa-85-94-ma-sonucu-yaz-l-zet",
-    "title": "NINERS Chemnitz - TOFAŞ: 85-94 (Maç sonucu-yazılı özet)",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795053954.2576568
-  },
-  {
     "slug": "esenler-erokspor-rilski-sportist-113-62-ma-sonucu-",
     "title": "Esenler Erokspor-Rilski Sportist: 113-62 (Maç sonucu-yazılı özet)",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796564937.933981
+  },
+  {
+    "slug": "ali-habe-o-lu-i-lk-hedefim-trabzonspor-da-ampiyonl",
+    "title": "Ali Habeşoğlu: \"İlk hedefim Trabzonspor’da şampiyonluk yaşamak\"",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1796592971.9139767
   }
 ]
