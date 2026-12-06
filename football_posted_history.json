@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ognjen-mimovic-e-gaziantep-fk-talip-oldu",
-    "title": "Ognjen Mimovic’e Gaziantep FK talip oldu!",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795038174.6796982
-  },
-  {
     "slug": "be-ikta-real-madrid-83-79-ma-sonucu-yaz-l-zet",
     "title": "Beşiktaş - Real Madrid: 83-79 (Maç sonucu-yazılı özet)",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "A MİLLİ TAKIM",
     "status": "posted_telegram",
     "ts": 1796513011.904829
+  },
+  {
+    "slug": "villarreal-real-sociedad-3-1-ma-sonucu-yaz-l-zet",
+    "title": "Villarreal-Real Sociedad: 3-1 (Maç sonucu-yazılı özet)",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796530142.4809096
   }
 ]
