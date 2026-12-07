@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-kislyak-i-in-masada-i-te-cska-moskova-n",
-    "title": "Fenerbahçe, Kislyak için masada! İşte CSKA Moskova'nın istediği bonservis...",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795071422.8500772
-  },
-  {
     "slug": "fenerbah-e-ile-g-ztepe-aras-nda-arda-okan-kurtulan",
     "title": "Fenerbahçe ile Göztepe arasında Arda Okan Kurtulan pazarlığı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796612294.7272544
+  },
+  {
+    "slug": "s-per-lig-de-ampiyonluk-oranlar-g-ncellendi-7-aral",
+    "title": "Süper Lig'de şampiyonluk oranları güncellendi | 7 Aralık 2026",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796647230.1862803
   }
 ]
