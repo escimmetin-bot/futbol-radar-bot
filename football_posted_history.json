@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-ile-g-ztepe-aras-nda-arda-okan-kurtulan",
-    "title": "Fenerbahçe ile Göztepe arasında Arda Okan Kurtulan pazarlığı",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795081020.208558
-  },
-  {
     "slug": "g-ztepe-de-juan-ve-andre-henrique-skor-y-k-n-ekiyo",
     "title": "Göztepe’de Juan ve Andre Henrique, skor yükünü çekiyor",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796647230.1862803
+  },
+  {
+    "slug": "atina-da-aek-galasatasaray-ma-na-zel-haz-rl-k",
+    "title": "Atina'da AEK - Galasatasaray maçına özel hazırlık",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796697991.8523364
   }
 ]
