@@ -1,12 +1,5 @@
 [
   {
-    "slug": "g-ztepe-de-juan-ve-andre-henrique-skor-y-k-n-ekiyo",
-    "title": "Göztepe’de Juan ve Andre Henrique, skor yükünü çekiyor",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795089153.5090427
-  },
-  {
     "slug": "lille-in-berke-zer-i-in-istedi-i-bonservis-belli-o",
     "title": "Lille'in Berke Özer için istediği bonservis belli oldu! İki teklif var",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796697991.8523364
+  },
+  {
+    "slug": "amedspor-da-ayr-l-k-resmi-a-klama-geldi",
+    "title": "Amedspor'da ayrılık! Resmi açıklama geldi",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1796737945.047022
   }
 ]
