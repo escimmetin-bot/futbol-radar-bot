@@ -1,12 +1,5 @@
 [
   {
-    "slug": "lille-in-berke-zer-i-in-istedi-i-bonservis-belli-o",
-    "title": "Lille'in Berke Özer için istediği bonservis belli oldu! İki teklif var",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795097507.7866845
-  },
-  {
     "slug": "fenerbah-e-arad-10-numaray-buldu-rodrigo-zalazar",
     "title": "Fenerbahçe aradığı 10 numarayı buldu: Rodrigo Zalazar",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1796737945.047022
+  },
+  {
+    "slug": "aek-galatasaray-3-3-ma-sonucu-yaz-l-zet",
+    "title": "AEK - Galatasaray: 3-3 (Maç sonucu-yazılı özet)",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796776167.6087801
   }
 ]
