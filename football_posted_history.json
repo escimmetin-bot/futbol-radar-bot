@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-arad-10-numaray-buldu-rodrigo-zalazar",
-    "title": "Fenerbahçe aradığı 10 numarayı buldu: Rodrigo Zalazar",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795105768.3319306
-  },
-  {
     "slug": "bursaspor-da-nate-watson-ile-yollar-ayr-ld-i-te-ye",
     "title": "Bursaspor'da Nate Watson ile yollar ayrıldı! İşte yeni takımı",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796776167.6087801
+  },
+  {
+    "slug": "be-ikta-ta-yasin-zcan-a-s-per-lig-den-transfer-kan",
+    "title": "Beşiktaş'ta Yasin Özcan'a Süper Lig'den transfer kancası",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1796817130.6685066
   }
 ]
