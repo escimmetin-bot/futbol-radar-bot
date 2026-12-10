@@ -1,12 +1,5 @@
 [
   {
-    "slug": "osimhen-salah-vlahovic-hepsini-geride-b-rakan-isim",
-    "title": "Osimhen, Salah, Vlahovic... Hepsini geride bırakan isim belli oldu!",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795119960.7132366
-  },
-  {
     "slug": "yazili-zet-olimpia-milano-fenerbah-e-tarfin-ma-son",
     "title": "(YAZILI ÖZET) Olimpia Milano - Fenerbahçe Tarfin Maç Sonucu: 78-70",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1796868090.5355363
+  },
+  {
+    "slug": "okan-buruk-a-g-nderme-aek-den-resmi-a-klama",
+    "title": "Okan Buruk'a gönderme! AEK'den resmi açıklama",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1796922227.0629604
   }
 ]
