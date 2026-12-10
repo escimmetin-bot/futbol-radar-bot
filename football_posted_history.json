@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bursaspor-da-nate-watson-ile-yollar-ayr-ld-i-te-ye",
-    "title": "Bursaspor'da Nate Watson ile yollar ayrıldı! İşte yeni takımı",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795112220.0200126
-  },
-  {
     "slug": "osimhen-salah-vlahovic-hepsini-geride-b-rakan-isim",
     "title": "Osimhen, Salah, Vlahovic... Hepsini geride bırakan isim belli oldu!",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1796817130.6685066
+  },
+  {
+    "slug": "lask-fenerbah-e-2-2-ma-sonucu-yaz-l-zet",
+    "title": "LASK - Fenerbahçe: 2-2 (Maç sonucu-yazılı özet)",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1796868090.5355363
   }
 ]
