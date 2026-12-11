@@ -1,12 +1,5 @@
 [
   {
-    "slug": "yazili-zet-olimpia-milano-fenerbah-e-tarfin-ma-son",
-    "title": "(YAZILI ÖZET) Olimpia Milano - Fenerbahçe Tarfin Maç Sonucu: 78-70",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795126587.9860706
-  },
-  {
     "slug": "ertu-rul-do-an-3-futbolcuya-resmi-teklif-geldi",
     "title": "Ertuğrul Doğan: \"3 futbolcuya resmi teklif geldi\"",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1796922227.0629604
+  },
+  {
+    "slug": "i-zle-41-ya-ndaki-hugo-rodallega-dan-kritik-ma-ta-",
+    "title": "İZLE | 41 yaşındaki Hugo Rodallega'dan kritik maçta müthiş gol",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1796978287.3250527
   }
 ]
