@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ertu-rul-do-an-3-futbolcuya-resmi-teklif-geldi",
-    "title": "Ertuğrul Doğan: \"3 futbolcuya resmi teklif geldi\"",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1795133522.8759685
-  },
-  {
     "slug": "sarunas-jasikevicius-zihnimiz-yeterince-berrak-de-",
     "title": "Sarunas Jasikevicius: \"Zihnimiz yeterince berrak değildi\"",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1796978287.3250527
+  },
+  {
+    "slug": "be-ikta-tan-a-klama-i-ki-y-ld-z-n-da-ayn-b-lgesind",
+    "title": "Beşiktaş'tan açıklama: İki yıldızın da aynı bölgesinde sorun",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797040923.8563406
   }
 ]
