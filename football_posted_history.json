@@ -1,12 +1,5 @@
 [
   {
-    "slug": "barcelona-man-utd-lu-martinez-i-hedef-al-yor-cuma-",
-    "title": "Barcelona, ​​Man Utd'lu Martinez'i hedef alıyor - Cuma günkü dedikodu",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795153972.7161245
-  },
-  {
     "slug": "nder-zen-transferi-bitirmeye-gidiyor-kiral-k-gelec",
     "title": "Önder Özen transferi bitirmeye gidiyor! Kiralık gelecek...",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1797145217.9400802
+  },
+  {
+    "slug": "fenerbah-e-3-1-trabzonspor-ma-sonucu-f-rt-na-kad-k",
+    "title": "Fenerbahçe 3-1 Trabzonspor maç sonucu - Fırtına Kadıköy'de dindi!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797201756.3159797
   }
 ]
