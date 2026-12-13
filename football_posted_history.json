@@ -1,12 +1,5 @@
 [
   {
-    "slug": "arsenal-in-malzemeleri-var-ama-avrupa-n-n-se-kinle",
-    "title": "Arsenal'in 'malzemeleri var' ama Avrupa'nın seçkinleri başka bir seviyede",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795146174.0132473
-  },
-  {
     "slug": "barcelona-man-utd-lu-martinez-i-hedef-al-yor-cuma-",
     "title": "Barcelona, ​​Man Utd'lu Martinez'i hedef alıyor - Cuma günkü dedikodu",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797095262.2322328
+  },
+  {
+    "slug": "be-ikta-2-futbolcuyu-yak-n-takibe-ald",
+    "title": "Beşiktaş 2 futbolcuyu yakın takibe aldı!",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1797145217.9400802
   }
 ]
