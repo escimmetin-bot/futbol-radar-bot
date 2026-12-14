@@ -1,12 +1,5 @@
 [
   {
-    "slug": "nder-zen-transferi-bitirmeye-gidiyor-kiral-k-gelec",
-    "title": "Önder Özen transferi bitirmeye gidiyor! Kiralık gelecek...",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795162294.3843632
-  },
-  {
     "slug": "galatasaray-da-g-zden-d-en-kaan-ayhan-n-g-r-t-kul-",
     "title": "Galatasaray'da gözden düşen Kaan Ayhan'ın görüştüğü kulüp ortaya çıktı",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797201756.3159797
+  },
+  {
+    "slug": "be-ikta-n-lukebakio-plan-belli-oldu",
+    "title": "Beşiktaş'ın Lukebakio planı belli oldu",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1797243857.5178316
   }
 ]
