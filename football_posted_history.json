@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-da-g-zden-d-en-kaan-ayhan-n-g-r-t-kul-",
-    "title": "Galatasaray'da gözden düşen Kaan Ayhan'ın görüştüğü kulüp ortaya çıktı",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795170596.4545374
-  },
-  {
     "slug": "be-ikta-l-y-neticiden-transfer-m-jdesi",
     "title": "Beşiktaşlı yöneticiden transfer müjdesi",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1797243857.5178316
+  },
+  {
+    "slug": "fenerbah-e-transfer-haberleri-emre-bel-zo-lu-nun-h",
+    "title": "Fenerbahçe transfer haberleri: Emre Belözoğlu'nun hayalindeki isim",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797321116.5326998
   }
 ]
