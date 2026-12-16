@@ -1,12 +1,5 @@
 [
   {
-    "slug": "be-ikta-l-y-neticiden-transfer-m-jdesi",
-    "title": "Beşiktaşlı yöneticiden transfer müjdesi",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795177295.4541497
-  },
-  {
     "slug": "arda-g-ler-in-ard-ndan-imdi-de-brahim-diaz",
     "title": "Arda Güler'in ardından şimdi de Brahim Diaz!",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797321116.5326998
+  },
+  {
+    "slug": "sig-strasbourg-galatasaray-mct-technic-88-95-ma-so",
+    "title": "SIG Strasbourg-Galatasaray MCT Technic: 88-95 (Maç sonucu-yazılı özet)",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1797391367.3073754
   }
 ]
