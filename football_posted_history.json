@@ -1,12 +1,5 @@
 [
   {
-    "slug": "emre-bel-zo-lu-eski-y-ld-z-geri-getiriyor",
-    "title": "Emre Belözoğlu, eski yıldızı geri getiriyor",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795193398.5365252
-  },
-  {
     "slug": "formula-1-de-ayr-l-k-yerine-mercedes-pilotu-geldi",
     "title": "Formula 1'de ayrılık! Yerine Mercedes pilotu geldi",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797432195.768898
+  },
+  {
+    "slug": "trabzonspor-a-richarlison-transferinde-rakip-kt",
+    "title": "Trabzonspor'a, Richarlison transferinde rakip çıktı!",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797460141.1305382
   }
 ]
