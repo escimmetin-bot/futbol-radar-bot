@@ -1,12 +1,5 @@
 [
   {
-    "slug": "arda-g-ler-in-ard-ndan-imdi-de-brahim-diaz",
-    "title": "Arda Güler'in ardından şimdi de Brahim Diaz!",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795186448.9387014
-  },
-  {
     "slug": "emre-bel-zo-lu-eski-y-ld-z-geri-getiriyor",
     "title": "Emre Belözoğlu, eski yıldızı geri getiriyor",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1797391367.3073754
+  },
+  {
+    "slug": "fenerbah-e-de-10-numara-ve-golc-harek-t",
+    "title": "Fenerbahçe'de 10 numara ve golcü harekâtı!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797432195.768898
   }
 ]
