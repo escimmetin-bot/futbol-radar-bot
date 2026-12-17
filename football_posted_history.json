@@ -1,12 +1,5 @@
 [
   {
-    "slug": "partizan-91-87-be-ikta-ma-sonucu-kartal-uzatmada-m",
-    "title": "Partizan 91-87 Beşiktaş Maç Sonucu | Kartal uzatmada mağlup oldu!",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795226409.163358
-  },
-  {
     "slug": "al-ahli-3-1-al-nassr-merih-demiral-y-ld-zla-t-rona",
     "title": "Al Ahli 3-1 Al Nassr: Merih Demiral yıldızlaştı, Ronaldo'nun serisi bitti!",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1797523009.0890136
+  },
+  {
+    "slug": "al-riyadh-0-2-al-ittihad-ma-sonucu-en-nesyri-den-2",
+    "title": "Al-Riyadh 0-2 Al-Ittihad maç sonucu | En-Nesyri'den 2 gol",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797538491.5057857
   }
 ]
