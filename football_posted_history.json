@@ -1,12 +1,5 @@
 [
   {
-    "slug": "trabzonspor-dan-transfer-itiraf-7-milyon-euro-iste",
-    "title": "Trabzonspor'dan transfer itirafı: \"7 milyon Euro istediler\"",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1795210641.2974374
-  },
-  {
     "slug": "osimhen-man-utd-un-transferine-merakl-cumartesi-g-",
     "title": "Osimhen, Man Utd'un transferine meraklı - Cumartesi günkü dedikodular",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1797475235.69052
+  },
+  {
+    "slug": "emre-bel-zo-lu-4-y-ld-z-n-biletini-kesti",
+    "title": "Emre Belözoğlu 4 yıldızın biletini kesti!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797498384.6661747
   }
 ]
