@@ -1,12 +1,5 @@
 [
   {
-    "slug": "osimhen-man-utd-un-transferine-merakl-cumartesi-g-",
-    "title": "Osimhen, Man Utd'un transferine meraklı - Cumartesi günkü dedikodular",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795217838.5010583
-  },
-  {
     "slug": "partizan-91-87-be-ikta-ma-sonucu-kartal-uzatmada-m",
     "title": "Partizan 91-87 Beşiktaş Maç Sonucu | Kartal uzatmada mağlup oldu!",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797498384.6661747
+  },
+  {
+    "slug": "galatasaray-da-ara-transfer-bombas-4-y-ld-z-imzay-",
+    "title": "Galatasaray'da ara transfer bombası: 4 yıldız imzayı atıyor!",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1797523009.0890136
   }
 ]
