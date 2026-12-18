@@ -1,12 +1,5 @@
 [
   {
-    "slug": "cristiano-ronaldo-986-gol-n-att-1000-gol-hedefine-",
-    "title": "Cristiano Ronaldo 986. golünü attı! 1000 gol hedefine 14 gol kaldı",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795239975.9543157
-  },
-  {
     "slug": "avrupa-n-n-g-z-olaitan-da-be-ikta-tan-ters-k-e",
     "title": "Avrupa'nın gözü Olaitan'da! Beşiktaş'tan ters köşe",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797551150.3899405
+  },
+  {
+    "slug": "folcarelli-den-sakatl-k-ve-ma-lubiyet-a-klamas",
+    "title": "Folcarelli'den sakatlık ve mağlubiyet açıklaması",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797564284.698988
   }
 ]
