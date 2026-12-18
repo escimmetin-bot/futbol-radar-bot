@@ -1,12 +1,5 @@
 [
   {
-    "slug": "avrupa-n-n-g-z-olaitan-da-be-ikta-tan-ters-k-e",
-    "title": "Avrupa'nın gözü Olaitan'da! Beşiktaş'tan ters köşe",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795248099.3527365
-  },
-  {
     "slug": "roma-dan-trabzonspor-a-20-milyonluk-euro-luk-tekli",
     "title": "Roma'dan Trabzonspor'a 20 milyonluk Euro'luk teklif",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1797564284.698988
+  },
+  {
+    "slug": "s-per-bilgisayardan-trabzonspor-un-uefa-konferans-",
+    "title": "Süper bilgisayardan, Trabzonspor'un UEFA Konferans Ligi şampiyonluğuiçin flaş tahmin",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797587808.357086
   }
 ]
