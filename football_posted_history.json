@@ -1,12 +1,5 @@
 [
   {
-    "slug": "roma-dan-trabzonspor-a-20-milyonluk-euro-luk-tekli",
-    "title": "Roma'dan Trabzonspor'a 20 milyonluk Euro'luk teklif",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795256083.010746
-  },
-  {
     "slug": "be-ikta-tan-d-nya-ap-nda-transfer-hamlesi-hedef-ou",
     "title": "Beşiktaş'tan dünya çapında transfer hamlesi! Hedef Ousmane Diomande",
     "club": "BEŞİKTAŞ",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1797587808.357086
+  },
+  {
+    "slug": "48-milyon-euroluk-y-ld-z-i-in-fenerbah-e-f-rsat-ko",
+    "title": "48 milyon euroluk yıldız için Fenerbahçe fırsat kolluyor! Pochettino'dan açıklama",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797609677.2228382
   }
 ]
