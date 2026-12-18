@@ -1,12 +1,5 @@
 [
   {
-    "slug": "be-ikta-tan-d-nya-ap-nda-transfer-hamlesi-hedef-ou",
-    "title": "Beşiktaş'tan dünya çapında transfer hamlesi! Hedef Ousmane Diomande",
-    "club": "BEŞİKTAŞ",
-    "status": "posted_telegram",
-    "ts": 1795262952.7953815
-  },
-  {
     "slug": "i-smi-dortmund-la-an-lm-t-yunus-akg-n-den-klas-gol",
     "title": "İsmi Dortmund'la anılmıştı: Yunus Akgün'den klas gol!",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797609677.2228382
+  },
+  {
+    "slug": "emre-bel-zo-lu-ndan-kas-mpa-a-beraberli-i-sonras-t",
+    "title": "Emre Belözoğlu'ndan Kasımpaşa beraberliği sonrası transfer açıklaması!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797625631.1673987
   }
 ]
