@@ -1,12 +1,5 @@
 [
   {
-    "slug": "berkan-kutlu-beni-dinledi-ve-gol-oldu",
-    "title": "Berkan Kutlu: “Beni dinledi ve gol oldu”",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795291724.5118008
-  },
-  {
     "slug": "real-madrid-celta-vigo-2-1-ma-sonucu-yaz-l-zet",
     "title": "Real Madrid - Celta Vigo: 2-1 (Maç sonucu-yazılı özet)",
     "club": "REAL MADRİD / ARDA GÜLER",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1797672659.1176598
+  },
+  {
+    "slug": "giresun-sanayispor-trabzonspor-0-5-ma-sonucu-yaz-l",
+    "title": "Giresun Sanayispor-Trabzonspor: 0-5 (Maç sonucu-yazılı özet)",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797692926.381388
   }
 ]
