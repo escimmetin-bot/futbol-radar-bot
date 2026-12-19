@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-n-rakibi-aston-villa-sahas-nda-tak-ld",
-    "title": "Galatasaray'ın rakibi Aston Villa sahasında takıldı!",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795284342.8974965
-  },
-  {
     "slug": "berkan-kutlu-beni-dinledi-ve-gol-oldu",
     "title": "Berkan Kutlu: “Beni dinledi ve gol oldu”",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1797650373.9424384
+  },
+  {
+    "slug": "manchester-city-nin-y-ld-z-be-ikta-n-g-ndeminde",
+    "title": "Manchester City'nin yıldızı Beşiktaş'ın gündeminde",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1797672659.1176598
   }
 ]
