@@ -1,12 +1,5 @@
 [
   {
-    "slug": "real-madrid-celta-vigo-2-1-ma-sonucu-yaz-l-zet",
-    "title": "Real Madrid - Celta Vigo: 2-1 (Maç sonucu-yazılı özet)",
-    "club": "REAL MADRİD / ARDA GÜLER",
-    "status": "posted_telegram",
-    "ts": 1795298844.7564921
-  },
-  {
     "slug": "emre-bel-zo-lu-ndan-penalt-s-zleri-vedat-a-net-itm",
     "title": "Emre Belözoğlu'ndan penaltı sözleri: \"Vedat’a net itme var\"",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1797692926.381388
+  },
+  {
+    "slug": "galatasaray-alanyaspor-ma-sonras-okan-buruk-tan-tr",
+    "title": "Galatasaray - Alanyaspor maçı sonrası Okan Buruk'tan transfer itirafı",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1797707658.429478
   }
 ]
