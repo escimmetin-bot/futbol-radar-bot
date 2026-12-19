@@ -1,12 +1,5 @@
 [
   {
-    "slug": "emre-bel-zo-lu-ndan-penalt-s-zleri-vedat-a-net-itm",
-    "title": "Emre Belözoğlu'ndan penaltı sözleri: \"Vedat’a net itme var\"",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795305651.0473032
-  },
-  {
     "slug": "fenerbah-e-galatasaray-n-11-puan-gerisine-d-t",
     "title": "Fenerbahçe, Galatasaray'ın 11 puan gerisine düştü",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1797707658.429478
+  },
+  {
+    "slug": "u-urcan-ak-r-dan-galatasaray-alanyaspor-ma-sonras-",
+    "title": "Uğurcan Çakır'dan Galatasaray - Alanyaspor maçı sonrası yemin",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1797719168.1502802
   }
 ]
