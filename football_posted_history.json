@@ -1,12 +1,5 @@
 [
   {
-    "slug": "okan-buruk-un-neden-k-rm-z-kart-g-rd-ortaya-kt",
-    "title": "Okan Buruk'un neden kırmızı kart gördüğü ortaya çıktı!",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795334482.4098954
-  },
-  {
     "slug": "galatasaray-aston-villa-ma-n-hakemi-belli-oldu",
     "title": "Galatasaray-Aston Villa maçını hakemi belli oldu",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797771577.8568614
+  },
+  {
+    "slug": "ne-yapt-n-oulai-tak-m-n-yakt-kariyerinde-ikinci-ke",
+    "title": "Ne yaptın Oulai! Takımını yaktı, kariyerinde ikinci kez yaşadı",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797788326.1737611
   }
 ]
