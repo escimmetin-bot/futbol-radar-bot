@@ -1,12 +1,5 @@
 [
   {
-    "slug": "yazili-zet-bursaspor-pizzabulls-band-rma-bordo-bk-",
-    "title": "(YAZILI ÖZET) Bursaspor - Pizzabulls Bandırma Bordo BK Maç Sonucu: 85-89",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795318972.4067197
-  },
-  {
     "slug": "ernest-muci-ye-s-rpriz-teklif-22-milyon-euro",
     "title": "Ernest Muci'ye sürpriz teklif: 22 milyon Euro!",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1797729342.4384935
+  },
+  {
+    "slug": "arsenal-in-y-ld-z-i-stanbul-a-geliyor-gelecek-haft",
+    "title": "Arsenal'in yıldızı İstanbul'a geliyor! Gelecek hafta imza atacak",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797749295.4466856
   }
 ]
