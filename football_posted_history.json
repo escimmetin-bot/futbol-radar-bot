@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-galatasaray-n-11-puan-gerisine-d-t",
-    "title": "Fenerbahçe, Galatasaray'ın 11 puan gerisine düştü",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795312701.9223194
-  },
-  {
     "slug": "yazili-zet-bursaspor-pizzabulls-band-rma-bordo-bk-",
     "title": "(YAZILI ÖZET) Bursaspor - Pizzabulls Bandırma Bordo BK Maç Sonucu: 85-89",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1797719168.1502802
+  },
+  {
+    "slug": "galatasaray-1-1-alanyaspor-ma-sonucu-ivan-cedric-8",
+    "title": "Galatasaray 1-1 Alanyaspor maç sonucu | Ivan Cedric 89'da attı",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1797729342.4384935
   }
 ]
