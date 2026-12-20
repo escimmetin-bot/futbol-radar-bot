@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ernest-muci-ye-s-rpriz-teklif-22-milyon-euro",
-    "title": "Ernest Muci'ye sürpriz teklif: 22 milyon Euro!",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1795326431.9546835
-  },
-  {
     "slug": "okan-buruk-un-neden-k-rm-z-kart-g-rd-ortaya-kt",
     "title": "Okan Buruk'un neden kırmızı kart gördüğü ortaya çıktı!",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797749295.4466856
+  },
+  {
+    "slug": "fenerbah-e-den-real-betis-e-teklif-asensio",
+    "title": "Fenerbahçe'den Real Betis'e teklif! Asensio...",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797771577.8568614
   }
 ]
