@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-aston-villa-ma-n-hakemi-belli-oldu",
-    "title": "Galatasaray-Aston Villa maçını hakemi belli oldu",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795342370.5446951
-  },
-  {
     "slug": "galatasaray-da-iki-imza-birden",
     "title": "Galatasaray'da iki imza birden",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1797788326.1737611
+  },
+  {
+    "slug": "ertu-rul-do-an-dan-fla-richarlison-a-klamas",
+    "title": "Ertuğrul Doğan'dan flaş Richarlison açıklaması!",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797800271.1469772
   }
 ]
