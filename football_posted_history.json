@@ -1,12 +1,5 @@
 [
   {
-    "slug": "manchester-city-deki-galibiyet-avrupa-n-n-umutlar-",
-    "title": "Manchester City'deki galibiyet Avrupa'nın umutlarını artırırken, Spurs \"herkese uygun bir maç\"",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795370684.485964
-  },
-  {
     "slug": "yazili-zet-be-ikta-fuzul-fenerbah-e-tarfin-ma-sonu",
     "title": "(YAZILI ÖZET) Beşiktaş Fuzul - Fenerbahçe Tarfin Maç Sonucu: 92-88",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1797863779.3566806
+  },
+  {
+    "slug": "striker-centre-back-and-left-back-rock-bottom-man-",
+    "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+    "club": "SÜPER LİG",
+    "status": "posted_telegram",
+    "ts": 1797891616.6680336
   }
 ]
