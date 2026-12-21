@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-de-shakhtar-donetsk-ma-haz-rl-klar-ba-l",
-    "title": "Fenerbahçe'de Shakhtar Donetsk maçı hazırlıkları başladı",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795357137.6793303
-  },
-  {
     "slug": "konyaspor-2-4-be-ikta-ma-sonucu-kartal-dan-derbi-n",
     "title": "Konyaspor 2-4 Beşiktaş maç sonucu | Kartal’dan derbi öncesi kritik zafer!",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797811790.3344254
+  },
+  {
+    "slug": "galatasaray-da-ilk-ayr-l-k-ma-n-ard-ndan-tak-m-ark",
+    "title": "Galatasaray'da ilk ayrılık! Maçın ardından takım arkadaşlarıyla ve teknik neyetle vedalaştı",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1797832854.735052
   }
 ]
