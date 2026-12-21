@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-da-iki-imza-birden",
-    "title": "Galatasaray'da iki imza birden",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795349187.9198585
-  },
-  {
     "slug": "fenerbah-e-de-shakhtar-donetsk-ma-haz-rl-klar-ba-l",
     "title": "Fenerbahçe'de Shakhtar Donetsk maçı hazırlıkları başladı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1797800271.1469772
+  },
+  {
+    "slug": "al-jazira-anderson-talisca-n-n-gol-yle-katar-bae-s",
+    "title": "Al Jazira, Anderson Talisca'nın golüyle Katar-BAE Süper Kupası'nı kazandı",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797811790.3344254
   }
 ]
