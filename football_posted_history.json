@@ -1,12 +1,5 @@
 [
   {
-    "slug": "getafe-atletico-madrid-0-3-ma-sonucu-ma-zeti-yaz-l",
-    "title": "Getafe - Atletico Madrid: 0-3 Maç sonucu, maç özeti (Yazılı)",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795398483.0654356
-  },
-  {
     "slug": "dusan-alimpijevic-bu-ini-ler-k-lar-normal",
     "title": "Dusan Alimpijevic: \"Bu inişler çıkışlar normal\"",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1797962181.489886
+  },
+  {
+    "slug": "fenerbah-e-erzincanspor-6-1-ma-sonucu-ma-zeti-yaz-",
+    "title": "Fenerbahçe - Erzincanspor: 6-1 Maç sonucu, maç özeti (Yazılı)",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797979234.0957084
   }
 ]
