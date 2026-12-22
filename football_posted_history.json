@@ -1,12 +1,5 @@
 [
   {
-    "slug": "yazili-zet-be-ikta-fuzul-fenerbah-e-tarfin-ma-sonu",
-    "title": "(YAZILI ÖZET) Beşiktaş Fuzul - Fenerbahçe Tarfin Maç Sonucu: 92-88",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795378340.4606311
-  },
-  {
     "slug": "trabzonspor-ey-pspor-ma-n-n-ard-ndan-ayr-l-k-tak-m",
     "title": "Trabzonspor-Eyüpspor maçının ardından ayrılık! Takımdan gönderildi",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "SÜPER LİG",
     "status": "posted_telegram",
     "ts": 1797891616.6680336
+  },
+  {
+    "slug": "al-ittihad-4-al-shabab-4-ma-sonucu-en-nesyri-yine-",
+    "title": "Al Ittihad: 4 - Al Shabab: 4 Maç sonucu En-Nesyri yine gol attı!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1797910005.1905475
   }
 ]
