@@ -1,12 +1,5 @@
 [
   {
-    "slug": "dusan-alimpijevic-bu-ini-ler-k-lar-normal",
-    "title": "Dusan Alimpijevic: \"Bu inişler çıkışlar normal\"",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795405873.6643195
-  },
-  {
     "slug": "spor-yazarlar-trabzonspor-ey-pspor-ma-n-de-erlendi",
     "title": "Spor yazarları Trabzonspor-Eyüpspor maçını değerlendirdi",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1797979234.0957084
+  },
+  {
+    "slug": "trabzonspor-basketbol-ampiyonlar-ligi-ne-veda-etti",
+    "title": "Trabzonspor, Basketbol Şampiyonlar Ligi’ne veda etti!",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1797994894.2163134
   }
 ]
