@@ -1,12 +1,5 @@
 [
   {
-    "slug": "spor-yazarlar-trabzonspor-ey-pspor-ma-n-de-erlendi",
-    "title": "Spor yazarları Trabzonspor-Eyüpspor maçını değerlendirdi",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1795415692.3595679
-  },
-  {
     "slug": "galatasaray-dan-yunus-akg-n-ve-lucas-torreira-ya-y",
     "title": "Galatasaray'dan Yunus Akgün ve Lucas Torreira'ya yeni sözleşme!",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1797994894.2163134
+  },
+  {
+    "slug": "italiano-ayr-lmas-na-izin-vermedi-i-te-be-ikta-ta-",
+    "title": "Italiano ayrılmasına izin vermedi! İşte Beşiktaş'ta bileti kesilenler",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798022293.3114543
   }
 ]
