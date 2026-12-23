@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-dan-yunus-akg-n-ve-lucas-torreira-ya-y",
-    "title": "Galatasaray'dan Yunus Akgün ve Lucas Torreira'ya yeni sözleşme!",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795422143.7361417
-  },
-  {
     "slug": "shakhtar-donetsk-fenerbah-e-ma-n-n-hakemi-belli-ol",
     "title": "Shakhtar Donetsk-Fenerbahçe maçının hakemi belli oldu",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798022293.3114543
+  },
+  {
+    "slug": "malili-uzun-euroleague-i-birbirine-katt-devler-pe-",
+    "title": "Malili uzun EuroLeague'i birbirine kattı! Devler peşine düştü...",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798047758.204226
   }
 ]
