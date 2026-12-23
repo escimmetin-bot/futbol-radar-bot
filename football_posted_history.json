@@ -1,12 +1,5 @@
 [
   {
-    "slug": "shakhtar-donetsk-fenerbah-e-ma-n-n-hakemi-belli-ol",
-    "title": "Shakhtar Donetsk-Fenerbahçe maçının hakemi belli oldu",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795427480.4330668
-  },
-  {
     "slug": "okan-buruk-ampiyonlar-ligi-nde-her-alaca-n-z-puan-",
     "title": "Okan Buruk: \"Şampiyonlar Ligi'nde her alacağınız puan değerli\"",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798047758.204226
+  },
+  {
+    "slug": "galatasaray-mct-technic-cibona-zagreb-85-56-ma-son",
+    "title": "Galatasaray MCT Technic-Cibona Zagreb: 85-56 (Maç sonucu-yazılı özet)",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798064888.5800097
   }
 ]
