@@ -1,12 +1,5 @@
 [
   {
-    "slug": "okan-buruk-ampiyonlar-ligi-nde-her-alaca-n-z-puan-",
-    "title": "Okan Buruk: \"Şampiyonlar Ligi'nde her alacağınız puan değerli\"",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795434273.024248
-  },
-  {
     "slug": "atila-gerin-den-kayserispor-a-klamalar-36-gol-tran",
     "title": "Atila Gerin’den Kayserispor açıklamaları: 36 gol, transfer ve taraftar",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798064888.5800097
+  },
+  {
+    "slug": "ma-n-y-ld-z-berat-lu-konu-tu-i-yi-oyun-oldu",
+    "title": "Maçın yıldızı Berat Luş konuştu: \"İyi oyun oldu\"",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798080717.7902882
   }
 ]
