@@ -1,12 +1,5 @@
 [
   {
-    "slug": "psg-fenerbah-e-den-mason-greenwood-u-istiyor-trans",
-    "title": "PSG, Fenerbahçe'den Mason Greenwood'u istiyor! Transfer iddiası",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795452608.4095423
-  },
-  {
     "slug": "fenerbah-e-ye-arsenal-den-22-lik-y-ld-z",
     "title": "Fenerbahçe'ye Arsenal'den 22'lik yıldız!",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798105331.2802644
+  },
+  {
+    "slug": "avrupa-bu-transferi-konu-acak-perez-den-222-milyon",
+    "title": "Avrupa bu transferi konuşacak Perez'den 222 milyon euroluk teklif",
+    "club": "REAL MADRİD / ARDA GÜLER",
+    "status": "posted_telegram",
+    "ts": 1798131509.4673297
   }
 ]
