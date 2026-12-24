@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-ye-arsenal-den-22-lik-y-ld-z",
-    "title": "Fenerbahçe'ye Arsenal'den 22'lik yıldız!",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795459544.838061
-  },
-  {
     "slug": "burak-y-lmaz-kara-kara-d-n-yor-nce-fenerbah-e-sonr",
     "title": "Burak Yılmaz kara kara düşünüyor!  Önce Fenerbahçe, sonra Başakşehir",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "REAL MADRİD / ARDA GÜLER",
     "status": "posted_telegram",
     "ts": 1798131509.4673297
+  },
+  {
+    "slug": "arsenal-real-madrid-in-y-ld-z-na-g-z-n-dikti",
+    "title": "Arsenal, Real Madrid'in yıldızına gözünü dikti!",
+    "club": "REAL MADRİD / ARDA GÜLER",
+    "status": "posted_telegram",
+    "ts": 1798149006.1280503
   }
 ]
