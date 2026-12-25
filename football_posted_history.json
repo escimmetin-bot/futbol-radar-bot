@@ -1,12 +1,5 @@
 [
   {
-    "slug": "burak-y-lmaz-kara-kara-d-n-yor-nce-fenerbah-e-sonr",
-    "title": "Burak Yılmaz kara kara düşünüyor!  Önce Fenerbahçe, sonra Başakşehir",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795466476.977129
-  },
-  {
     "slug": "dzanan-musa-i-stanbul-dan-teklif-g-r-nce-fenerbah-",
     "title": "Dzanan Musa: \"İstanbul'dan teklif görünce Fenerbahçe sanmıştım\"",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "REAL MADRİD / ARDA GÜLER",
     "status": "posted_telegram",
     "ts": 1798149006.1280503
+  },
+  {
+    "slug": "richarlison-transferi-sadece-ba-lang-ertu-rul-do-a",
+    "title": "Richarlison transferi sadece başlangıç! Ertuğrul Doğan: \"Taraftarımıza sürprizlerin olduğunu garanti ediyorum\"",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1798164080.6785798
   }
 ]
