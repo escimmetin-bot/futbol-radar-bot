@@ -1,12 +1,5 @@
 [
   {
-    "slug": "savunarak-345-ma-kazanamazs-n-z-simeone-la-liga-re",
-    "title": "'Savunarak 345 maç kazanamazsınız' - Simeone La Liga rekorunu kırdı",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795490355.7877302
-  },
-  {
     "slug": "raya-dortmund-ma-n-ka-racak-ancak-sakatl-ciddi-de-",
     "title": "Raya Dortmund maçını kaçıracak ancak sakatlığı 'ciddi değil'",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798217119.987977
+  },
+  {
+    "slug": "mcburnie-yi-a-k-na-eviren-fenerbah-e-bask-s",
+    "title": "McBurnie'yi şaşkına çeviren Fenerbahçe baskısı!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798235279.6879098
   }
 ]
