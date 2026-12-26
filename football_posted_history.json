@@ -1,12 +1,5 @@
 [
   {
-    "slug": "mourinho-vinicius-u-sat-a-m-haz-rl-yor-canizares-t",
-    "title": "Mourinho, Vinicius'u satışa mı hazırlıyor? Canizares'ten iddalı sözler",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795524984.3775473
-  },
-  {
     "slug": "shakhtar-donetsk-fenerbah-e-ma-ne-zaman-hangi-kana",
     "title": "Shakhtar Donetsk - Fenerbahçe maçı ne zaman, hangi kanalda? Muhtemel 11'ler, sakat ve cezalılar",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798297373.1037474
+  },
+  {
+    "slug": "altekma-fenerbah-e-1-3-ma-sonucu-yaz-l-zet",
+    "title": "Altekma-Fenerbahçe: 1-3 (Maç sonucu-yazılı özet)",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798313551.229848
   }
 ]
