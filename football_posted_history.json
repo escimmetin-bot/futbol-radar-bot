@@ -1,12 +1,5 @@
 [
   {
-    "slug": "batrakov-un-menajeri-i-stanbul-a-geldi-s-zle-me-a-",
-    "title": "Batrakov'un menajeri İstanbul'a geldi! Sözleşme açıklaması...",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795517254.8228796
-  },
-  {
     "slug": "mourinho-vinicius-u-sat-a-m-haz-rl-yor-canizares-t",
     "title": "Mourinho, Vinicius'u satışa mı hazırlıyor? Canizares'ten iddalı sözler",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798272363.3389468
+  },
+  {
+    "slug": "yukatel-denizli-basket-fenerbah-e-tarfin-74-98-ma-",
+    "title": "Yukatel Denizli Basket-Fenerbahçe Tarfin: 74-98 (Maç sonucu-yazılı özet)",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798297373.1037474
   }
 ]
