@@ -1,12 +1,5 @@
 [
   {
-    "slug": "shakhtar-donetsk-fenerbah-e-ma-ne-zaman-hangi-kana",
-    "title": "Shakhtar Donetsk - Fenerbahçe maçı ne zaman, hangi kanalda? Muhtemel 11'ler, sakat ve cezalılar",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795534187.2859602
-  },
-  {
     "slug": "galatasaray-aston-villa-ma-canl-izle-linki",
     "title": "Galatasaray - Aston Villa maçı canlı izle linki",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798313551.229848
+  },
+  {
+    "slug": "be-ikta-n-politano-ya-sundu-u-teklif-belli-oldu-na",
+    "title": "Beşiktaş'ın Politano'ya sunduğu teklif belli oldu! Napoli'nin tutumu",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798326992.146497
   }
 ]
