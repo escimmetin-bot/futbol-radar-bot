@@ -1,12 +1,5 @@
 [
   {
-    "slug": "emre-bel-zo-lu-shakhtar-donetsk-ma-yla-fenerbah-e-",
-    "title": "Emre Belözoğlu, Shakhtar Donetsk maçıyla Fenerbahçe tarihine geçecek",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795508421.116123
-  },
-  {
     "slug": "batrakov-un-menajeri-i-stanbul-a-geldi-s-zle-me-a-",
     "title": "Batrakov'un menajeri İstanbul'a geldi! Sözleşme açıklaması...",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798250251.6167
+  },
+  {
+    "slug": "transfer-emre-bel-zo-lu-milli-y-ld-z-ikna-edecek",
+    "title": "Transfer: Emre Belözoğlu milli yıldızı ikna edecek",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798272363.3389468
   }
 ]
