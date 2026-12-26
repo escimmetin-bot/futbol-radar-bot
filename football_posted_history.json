@@ -1,12 +1,5 @@
 [
   {
-    "slug": "raya-dortmund-ma-n-ka-racak-ancak-sakatl-ciddi-de-",
-    "title": "Raya Dortmund maçını kaçıracak ancak sakatlığı 'ciddi değil'",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795498352.606205
-  },
-  {
     "slug": "emre-bel-zo-lu-shakhtar-donetsk-ma-yla-fenerbah-e-",
     "title": "Emre Belözoğlu, Shakhtar Donetsk maçıyla Fenerbahçe tarihine geçecek",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798235279.6879098
+  },
+  {
+    "slug": "abd-li-golc-sar-k-rm-z-l-formayla-ortaya-kt",
+    "title": "ABD'li golcü sarı-kırmızılı formayla ortaya çıktı",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798250251.6167
   }
 ]
