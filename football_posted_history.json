@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-aston-villa-1-0-ma-sonucu-ma-zeti-yaz-",
-    "title": "Galatasaray - Aston Villa: 1-0 Maç sonucu, maç özeti (Yazılı)",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795550034.70776
-  },
-  {
     "slug": "vi-deo-deniz-g-l-gol-n-att-kanlar-i-inde-kald",
     "title": "VİDEO | Deniz Gül golünü attı, kanlar içinde kaldı",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "A MİLLİ TAKIM",
     "status": "posted_telegram",
     "ts": 1798339377.535431
+  },
+  {
+    "slug": "g-saray-dan-ezeli-rakibinin-y-ld-z-na-kanca-bedava",
+    "title": "G.Saray'dan ezeli rakibinin yıldızına kanca! Bedavaya imza attırılacak",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798364542.2198765
   }
 ]
