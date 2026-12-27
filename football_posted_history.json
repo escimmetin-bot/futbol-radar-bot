@@ -1,12 +1,5 @@
 [
   {
-    "slug": "vi-deo-deniz-g-l-gol-n-att-kanlar-i-inde-kald",
-    "title": "VİDEO | Deniz Gül golünü attı, kanlar içinde kaldı",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795556787.019396
-  },
-  {
     "slug": "real-madrid-psv-eindhoven-5-1-ma-sonucu-yaz-l-zet",
     "title": "Real Madrid – PSV Eindhoven: 5-1 (Maç sonucu-yazılı özet)",
     "club": "REAL MADRİD / ARDA GÜLER",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798364542.2198765
+  },
+  {
+    "slug": "lesley-ugochukwu-transferinde-geli-me-burnley-ve-e",
+    "title": "Lesley Ugochukwu transferinde gelişme! Burnley ve Everton anlaştı",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798389965.4147952
   }
 ]
