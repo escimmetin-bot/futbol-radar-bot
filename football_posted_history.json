@@ -1,12 +1,5 @@
 [
   {
-    "slug": "real-madrid-psv-eindhoven-5-1-ma-sonucu-yaz-l-zet",
-    "title": "Real Madrid – PSV Eindhoven: 5-1 (Maç sonucu-yazılı özet)",
-    "club": "REAL MADRİD / ARDA GÜLER",
-    "status": "posted_telegram",
-    "ts": 1795563610.67329
-  },
-  {
     "slug": "yunus-akg-n-sahada-keyif-alan-bir-galatasaray-var",
     "title": "Yunus Akgün: \"Sahada keyif alan bir Galatasaray var\"",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798389965.4147952
+  },
+  {
+    "slug": "galatasaray-batrakov-ile-anla-t-85-milyon-euro-mas",
+    "title": "Galatasaray, Batrakov ile anlaştı! 85 milyon euro masada",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798406074.40441
   }
 ]
