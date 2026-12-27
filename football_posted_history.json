@@ -1,12 +1,5 @@
 [
   {
-    "slug": "galatasaray-aston-villa-ma-canl-izle-linki",
-    "title": "Galatasaray - Aston Villa maçı canlı izle linki",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795542291.7973797
-  },
-  {
     "slug": "galatasaray-aston-villa-1-0-ma-sonucu-ma-zeti-yaz-",
     "title": "Galatasaray - Aston Villa: 1-0 Maç sonucu, maç özeti (Yazılı)",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798326992.146497
+  },
+  {
+    "slug": "g-ztepe-de-ahmet-kandemir-d-nemi",
+    "title": "Göztepe'de Ahmet Kandemir dönemi!",
+    "club": "A MİLLİ TAKIM",
+    "status": "posted_telegram",
+    "ts": 1798339377.535431
   }
 ]
