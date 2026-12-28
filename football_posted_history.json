@@ -1,12 +1,5 @@
 [
   {
-    "slug": "yunus-akg-n-sahada-keyif-alan-bir-galatasaray-var",
-    "title": "Yunus Akgün: \"Sahada keyif alan bir Galatasaray var\"",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795572807.9380715
-  },
-  {
     "slug": "vi-deo-arda-g-ler-den-real-madrid-psv-ma-nda-2-asi",
     "title": "VİDEO | Arda Güler'den Real Madrid - PSV maçında 2 asist!",
     "club": "REAL MADRİD / ARDA GÜLER",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798406074.40441
+  },
+  {
+    "slug": "rashica-i-in-konyaspor-harekete-ge-ti-be-ikta-ta-s",
+    "title": "Rashica için Konyaspor harekete geçti! Beşiktaş'ta sıcak saatler",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798421242.7886066
   }
 ]
