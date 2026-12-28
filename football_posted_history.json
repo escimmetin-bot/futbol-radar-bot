@@ -1,12 +1,5 @@
 [
   {
-    "slug": "vi-deo-arda-g-ler-den-real-madrid-psv-ma-nda-2-asi",
-    "title": "VİDEO | Arda Güler'den Real Madrid - PSV maçında 2 asist!",
-    "club": "REAL MADRİD / ARDA GÜLER",
-    "status": "posted_telegram",
-    "ts": 1795581427.7492442
-  },
-  {
     "slug": "fenerbah-e-den-barcelona-kar-s-nda-m-thi-geri-d-n",
     "title": "Fenerbahçe'den Barcelona karşısında müthiş geri dönüş",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798421242.7886066
+  },
+  {
+    "slug": "ezeli-rakipten-transfer-hamlesi-galatasaray-milli-",
+    "title": "Ezeli rakipten transfer hamlesi! Galatasaray milli yıldızı istiyor",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798446839.3633456
   }
 ]
