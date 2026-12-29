@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-de-dzeko-ve-tadic-i-in-neden-veda-t-ren",
-    "title": "Fenerbahçe'de Dzeko ve Tadic için neden veda töreni düzenlenmedi? İşte o flaş gerçek",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795620594.2866826
-  },
-  {
     "slug": "pas-pas-yava-yava-manchester-city-nin-kaygan-makin",
     "title": "'Pas, pas, yavaş, yavaş' - Manchester City'nin kaygan makinesi durma noktasına geliyor",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1798567940.5296805
+  },
+  {
+    "slug": "fenerbah-e-de-menajer-alarm-yetki-vermedik",
+    "title": "Fenerbahçe'de menajer alarmı: Yetki vermedik!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798588260.4463675
   }
 ]
