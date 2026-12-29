@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-ma-ncesi-arda-turan-i-in-fla-ayr-l-k-id",
-    "title": "Fenerbahçe maçı öncesi Arda Turan için flaş ayrılık iddiası",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795603784.4421158
-  },
-  {
     "slug": "fenerbah-e-nin-eski-y-ld-z-t-rkiye-ye-d-nd-transfe",
     "title": "Fenerbahçe'nin eski yıldızı Türkiye'ye döndü! Transfer resmen açıklandı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798512226.3953886
+  },
+  {
+    "slug": "be-ikta-ta-ilk-ayr-l-k-leverkusen-devreye-girdi",
+    "title": "Beşiktaş'ta ilk ayrılık: Leverkusen devreye girdi",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798539489.8360238
   }
 ]
