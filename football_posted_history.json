@@ -1,12 +1,5 @@
 [
   {
-    "slug": "t-mer-metin-den-galatasaray-n-aston-villa-galibiye",
-    "title": "Tümer Metin'den Galatasaray'ın Aston Villa galibiyetinin ardından flaş derbi tahmini",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795595265.870751
-  },
-  {
     "slug": "fenerbah-e-ma-ncesi-arda-turan-i-in-fla-ayr-l-k-id",
     "title": "Fenerbahçe maçı öncesi Arda Turan için flaş ayrılık iddiası",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798486760.2172658
+  },
+  {
+    "slug": "celta-vigo-nun-lukaku-ya-yapt-teklif-ortaya-kt",
+    "title": "Celta Vigo'nun Lukaku'ya yaptığı teklif ortaya çıktı",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798512226.3953886
   }
 ]
