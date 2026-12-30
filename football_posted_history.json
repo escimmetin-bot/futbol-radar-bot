@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ma-sonucu-sabah-fk-barcelona-ma-sonucu-1-4",
-    "title": "(MAÇ SONUCU) Sabah FK - Barcelona Maç Sonucu: 1-4",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795643244.7474308
-  },
-  {
     "slug": "blunt-villa-galatasaray-n-son-ampiyonuna-yenildi",
     "title": "Blunt Villa, Galatasaray'ın son şampiyonuna yenildi",
     "club": "GALATASARAY",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798632407.2705722
+  },
+  {
+    "slug": "galatasaray-n-y-ld-z-ampiyonlar-ligi-nde-en-iyi-il",
+    "title": "Galatasaray'ın yıldızı Şampiyonlar Ligi'nde en iyi ilk 5'te",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798660115.8223424
   }
 ]
