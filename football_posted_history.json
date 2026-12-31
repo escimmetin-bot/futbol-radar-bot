@@ -1,12 +1,5 @@
 [
   {
-    "slug": "shakhtar-donetsk-fenerbah-e-0-1-ma-sonucu-yaz-l-ze",
-    "title": "Shakhtar Donetsk-Fenerbahçe: 0-1 (Maç sonucu-yazılı özet)",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795659085.5433614
-  },
-  {
     "slug": "slavia-prag-villarreal-0-1-ma-sonucu-yaz-l-zet",
     "title": "Slavia Prag-Villarreal: 0-1 (Maç sonucu-yazılı özet)",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798678055.9546225
+  },
+  {
+    "slug": "galatasaray-dan-s-per-lig-ekibinin-y-ld-z-na-kanca",
+    "title": "Galatasaray'dan Süper Lig ekibinin yıldızına kanca!",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798702571.9309993
   }
 ]
