@@ -1,12 +1,5 @@
 [
   {
-    "slug": "mer-r-nd-l-shakhtar-galibiyetinin-ard-ndan-emre-be",
-    "title": "Ömer Üründül, Shakhtar galibiyetinin ardından \"Emre Belözoğlu'na bir tavsiyem var\" diyerek açıkladı",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795676173.910623
-  },
-  {
     "slug": "ersin-destano-lu-nun-ma-nda-sarho-hakem-skandal",
     "title": "Ersin Destanoğlu'nun maçında\" sarhoş hakem\" skandalı",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798732493.6772947
+  },
+  {
+    "slug": "ayr-lmak-istemi-ti-real-madrid-de-endrick-oku",
+    "title": "Ayrılmak istemişti: Real Madrid'de Endrick şoku!",
+    "club": "REAL MADRİD / ARDA GÜLER",
+    "status": "posted_telegram",
+    "ts": 1798753226.3455207
   }
 ]
