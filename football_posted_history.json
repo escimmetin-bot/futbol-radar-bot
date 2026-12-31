@@ -1,12 +1,5 @@
 [
   {
-    "slug": "blunt-villa-galatasaray-n-son-ampiyonuna-yenildi",
-    "title": "Blunt Villa, Galatasaray'ın son şampiyonuna yenildi",
-    "club": "GALATASARAY",
-    "status": "posted_telegram",
-    "ts": 1795650032.9731252
-  },
-  {
     "slug": "shakhtar-donetsk-fenerbah-e-0-1-ma-sonucu-yaz-l-ze",
     "title": "Shakhtar Donetsk-Fenerbahçe: 0-1 (Maç sonucu-yazılı özet)",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798660115.8223424
+  },
+  {
+    "slug": "yazili-zet-bayern-m-nih-be-ikta-fuzul-ma-sonucu-72",
+    "title": "(YAZILI ÖZET) Bayern Münih - Beşiktaş Fuzul Maç Sonucu: 72-74",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798678055.9546225
   }
 ]
