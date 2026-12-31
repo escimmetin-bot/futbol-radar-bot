@@ -1,12 +1,5 @@
 [
   {
-    "slug": "slavia-prag-villarreal-0-1-ma-sonucu-yaz-l-zet",
-    "title": "Slavia Prag-Villarreal: 0-1 (Maç sonucu-yazılı özet)",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795667659.150699
-  },
-  {
     "slug": "mer-r-nd-l-shakhtar-galibiyetinin-ard-ndan-emre-be",
     "title": "Ömer Üründül, Shakhtar galibiyetinin ardından \"Emre Belözoğlu'na bir tavsiyem var\" diyerek açıkladı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "GALATASARAY",
     "status": "posted_telegram",
     "ts": 1798702571.9309993
+  },
+  {
+    "slug": "be-ikta-a-milan-dan-transfer-m-jdesi",
+    "title": "Beşiktaş'a Milan'dan transfer müjdesi!",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798732493.6772947
   }
 ]
