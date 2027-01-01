@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-nin-eski-y-ld-z-3-y-l-sonra-d-nd-transf",
-    "title": "Fenerbahçe'nin eski yıldızı 3 yıl sonra döndü! Transfer resmen açıklandı",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795690205.1264718
-  },
-  {
     "slug": "isak-liverpool-un-brugge-u-yendi-i-klinik-ma-ta-ik",
     "title": "Isak, Liverpool'un Brugge'u yendiği klinik maçta iki gol attı",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "BEŞİKTAŞ",
     "status": "posted_telegram",
     "ts": 1798770091.081611
+  },
+  {
+    "slug": "transfer-fenerbah-e-de-teklif-haz-rl-balogun-haz-r",
+    "title": "Transfer | Fenerbahçe'de teklif hazırlığı! Balogun hazır...",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798797564.5132906
   }
 ]
