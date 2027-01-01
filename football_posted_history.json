@@ -1,12 +1,5 @@
 [
   {
-    "slug": "diagne-bilmecesi-z-ld-kul-pten-resmi-a-klama",
-    "title": "Diagne bilmecesi çözüldü! Kulüpten resmi açıklama",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795706909.0205145
-  },
-  {
     "slug": "trabzonspor-da-ayr-l-k-talebi-reis-ve-y-netimden-i",
     "title": "Trabzonspor'da ayrılık talebi! Reis ve yönetimden izin istedi",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "TRABZONSPOR",
     "status": "posted_telegram",
     "ts": 1798826349.7593505
+  },
+  {
+    "slug": "fenerbah-e-kiral-k-g-nderdi-i-ngiltere-yi-birbirin",
+    "title": "Fenerbahçe kiralık gönderdi, İngiltere'yi birbirine kattı!",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798845392.9176438
   }
 ]
