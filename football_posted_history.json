@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ersin-destano-lu-nun-ma-nda-sarho-hakem-skandal",
-    "title": "Ersin Destanoğlu'nun maçında\" sarhoş hakem\" skandalı",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795681432.443512
-  },
-  {
     "slug": "fenerbah-e-nin-eski-y-ld-z-3-y-l-sonra-d-nd-transf",
     "title": "Fenerbahçe'nin eski yıldızı 3 yıl sonra döndü! Transfer resmen açıklandı",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "REAL MADRİD / ARDA GÜLER",
     "status": "posted_telegram",
     "ts": 1798753226.3455207
+  },
+  {
+    "slug": "be-ikta-arad-sa-kanad-buldu-riccardo-orsolini",
+    "title": "Beşiktaş aradığı sağ kanadı buldu: Riccardo Orsolini",
+    "club": "BEŞİKTAŞ",
+    "status": "posted_telegram",
+    "ts": 1798770091.081611
   }
 ]
