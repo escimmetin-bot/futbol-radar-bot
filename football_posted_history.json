@@ -1,12 +1,5 @@
 [
   {
-    "slug": "isak-liverpool-un-brugge-u-yendi-i-klinik-ma-ta-ik",
-    "title": "Isak, Liverpool'un Brugge'u yendiği klinik maçta iki gol attı",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795697871.6439965
-  },
-  {
     "slug": "diagne-bilmecesi-z-ld-kul-pten-resmi-a-klama",
     "title": "Diagne bilmecesi çözüldü! Kulüpten resmi açıklama",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798797564.5132906
+  },
+  {
+    "slug": "richarlison-stadyumda-taraftar-n-nde-s-zle-me-imza",
+    "title": "Richarlison, stadyumda taraftar önünde sözleşme imzalayacak atacak! İşte imza töreninin günü ve saati...",
+    "club": "TRABZONSPOR",
+    "status": "posted_telegram",
+    "ts": 1798826349.7593505
   }
 ]
