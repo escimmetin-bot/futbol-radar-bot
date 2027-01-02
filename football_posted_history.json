@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fenerbah-e-haberi-dusan-tadic-i-stanbul-dan-ayr-ld",
-    "title": "FENERBAHÇE HABERİ | Dusan Tadic İstanbul'dan ayrıldı!",
-    "club": "FENERBAHÇE",
-    "status": "posted_telegram",
-    "ts": 1795722879.0173216
-  },
-  {
     "slug": "f-bah-e-shakhtar-geride-b-rakarak-st-ste-galibiyet",
     "title": "F.Bahçe, Shakhtar'ı geride bırakarak üst üste galibiyetlere imza attı",
     "club": "SÜPER LİG",
@@ -1048,5 +1041,12 @@
     "club": "REAL MADRİD / ARDA GÜLER",
     "status": "posted_telegram",
     "ts": 1798860953.7495263
+  },
+  {
+    "slug": "berkan-kutlu-i-in-kocaelispor-a-teklif-geldi-mi-se",
+    "title": "Berkan Kutlu için Kocaelispor'a teklif geldi mi? Selçuk İnan açıkladı...",
+    "club": "FENERBAHÇE",
+    "status": "posted_telegram",
+    "ts": 1798887630.073739
   }
 ]
