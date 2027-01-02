@@ -1,12 +1,5 @@
 [
   {
-    "slug": "trabzonspor-da-ayr-l-k-talebi-reis-ve-y-netimden-i",
-    "title": "Trabzonspor'da ayrılık talebi! Reis ve yönetimden izin istedi",
-    "club": "TRABZONSPOR",
-    "status": "posted_telegram",
-    "ts": 1795715191.0725741
-  },
-  {
     "slug": "fenerbah-e-haberi-dusan-tadic-i-stanbul-dan-ayr-ld",
     "title": "FENERBAHÇE HABERİ | Dusan Tadic İstanbul'dan ayrıldı!",
     "club": "FENERBAHÇE",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798845392.9176438
+  },
+  {
+    "slug": "real-madrid-s-per-lig-y-ld-z-ile-anla-t",
+    "title": "Real Madrid Süper Lig yıldızı ile anlaştı",
+    "club": "REAL MADRİD / ARDA GÜLER",
+    "status": "posted_telegram",
+    "ts": 1798860953.7495263
   }
 ]
