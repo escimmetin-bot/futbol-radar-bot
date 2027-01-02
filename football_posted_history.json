@@ -1,12 +1,5 @@
 [
   {
-    "slug": "f-bah-e-shakhtar-geride-b-rakarak-st-ste-galibiyet",
-    "title": "F.Bahçe, Shakhtar'ı geride bırakarak üst üste galibiyetlere imza attı",
-    "club": "SÜPER LİG",
-    "status": "posted_telegram",
-    "ts": 1795729342.4784973
-  },
-  {
     "slug": "nce-kendi-kalesine-att-sonra-zaferi-ya-ad-cabral-k",
     "title": "Önce kendi kalesine attı, sonra zaferi yaşadı! Cabral konuştu",
     "club": "TRABZONSPOR",
@@ -1048,5 +1041,12 @@
     "club": "FENERBAHÇE",
     "status": "posted_telegram",
     "ts": 1798887630.073739
+  },
+  {
+    "slug": "i-ngilizlerin-rotas-galatasaray-a-d-nd-ferdi-kad-o",
+    "title": "İngilizlerin rotası Galatasaray'a döndü! Ferdi Kadıoğlu'nun takım arkadaşı olabilir",
+    "club": "GALATASARAY",
+    "status": "posted_telegram",
+    "ts": 1798910287.7613754
   }
 ]
